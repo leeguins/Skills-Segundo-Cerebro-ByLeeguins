@@ -1,0 +1,30 @@
+{
+  "boveda": "",
+  "carpetas": {
+    "estudio": "Estudio",
+    "proyectos": "Proyectos",
+    "ideas": "Ideas",
+    "reglas": "Reglas",
+    "papelera": "Papelera"
+  },
+  "estudio_por_anio": false,
+  "secciones_estudio": {
+    "material": "Material",
+    "apuntes": "Apuntes",
+    "practicas": "TPs",
+    "examenes": "Finales",
+    "externos": "ApuntesExternos",
+    "repos": "Repos Limpios"
+  },
+  "secciones_proyecto": {
+    "documentacion": "Documentacion",
+    "repo": "Repo Limpio",
+    "desarrollo": "Desarrollo"
+  },
+  "otras_areas": [],
+  "indices": true,
+  "frontmatter": true,
+  "enlaces_entre_ramas": false,
+  "no_tocar": [],
+  "github_usuario": ""
+}

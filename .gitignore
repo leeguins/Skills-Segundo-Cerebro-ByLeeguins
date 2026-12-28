@@ -1,0 +1,21 @@
+# Tu configuración personal: nunca al repo
+segundo-cerebro.json
+
+# Claude Code y Obsidian
+.claude/
+.obsidian/
+
+# Claves y variables locales
+.env
+.env.*
+*.key
+*.pem
+
+# Python, sistema y editores
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
